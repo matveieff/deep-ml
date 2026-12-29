@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T06:23:48.323Z",
+  "generated_at": "2026-12-29T06:29:26.079Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -50,6 +50,19 @@
       "path": "problems/0052-implement-recall-metric-in-binary-classification",
       "first_solved_at": "2026-12-29T06:23:47.571Z",
       "last_pushed_at": "2026-12-29T06:23:47.571Z",
+      "language": "python",
+      "lines": 23
+    },
+    "problem:61": {
+      "kind": "problem",
+      "id": "61",
+      "title": "Implement F-Score Calculation for Binary Classification",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/61",
+      "path": "problems/0061-implement-f-score-calculation-for-binary-classification",
+      "first_solved_at": "2026-12-29T06:29:24.966Z",
+      "last_pushed_at": "2026-12-29T06:29:24.966Z",
       "language": "python",
       "lines": 23
     }
